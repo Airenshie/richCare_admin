@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RichCare Admin</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+    <!-- LOGIN -->
+    <div class="login-box" id="loginBox">
+        <h1>RichCare</h1>
+        <p>Administrator Login</p>
+
+        <form id="loginForm">
+            <input type="password" id="password"
+                placeholder="Enter Password" required>
+            <button type="submit">Login</button>
+            <p id="error"></p>
+        </form>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div id="dashboard" style="display:none;">
+
+        <aside class="sidebar">
+            <h2>RichCare</h2>
+            <p>Admin Panel</p>
+
+            <a href="#overview">Dashboard</a>
+            <a href="#patients">Patients</a>
+            <a href="#appointments">Appointments</a>
+            <a href="index.html">Back to Website</a>
+            <button onclick="logout()">Logout</button>
+        </aside>
+
+        <main>
+            <header>
+                <h1>Admin Dashboard</h1>
+                <p>Welcome, Administrator!</p>
+            </header>
+
+            <section id="overview">
+                <h2>Overview</h2>
+
+                <div class="cards">
+                    <div class="card">
+                        <h3>Total Patients</h3>
+                        <h1 id="patientCount">0</h1>
+                    </div>
+
+                    <div class="card">
+                        <h3>Appointments</h3>
+                        <h1 id="appointmentCount">0</h1>
+                    </div>
+
+                    <div class="card">
+                        <h3>Pending Appointments</h3>
+                        <h1 id="pendingCount">0</h1>
+                    </div>
+                </div>
+            </section>
+
+            <section id="patients">
+                <h2>Patient / Queue Records</h2>
+
+                <div class="table-box">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Queue No.</th>
+                                <th>Name</th>
+                                <th>Contact</th>
+                                <th>Service</th>
+                                <th>Status</th>
+                                <th>Update</th>
+                            </tr>
+                        </thead>
+                        <tbody id="patientTable"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="appointments">
+                <h2>Appointment Records</h2>
+
+                <div class="table-box">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Contact</th>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Reason</th>
+                                <th>Status</th>
+                                <th>Update</th>
+                            </tr>
+                        </thead>
+                        <tbody id="appointmentTable"></tbody>
+                    </table>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>
