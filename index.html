@@ -3,277 +3,143 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>RichCare | Richwell Colleges</title>
+    <title>RichCare | Admin Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="navbar">
-    <a href="#home" class="logo">
-        <img src="https://scontent.fmnl37-1.fna.fbcdn.net/v/t39.30808-6/591966540_1234068245436016_2007946131934117471_n.jpg?stp=dst-jpg_tt6&cstp=mx1250x1250&ctp=s1250x1250&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeHLLSbXo-TazguB1Gc-Z3EvcpElGXEGkVhykSUZcQaRWBUIVhREez1ePSj0TQG21hRU5WvuGynYPZaXnvHUIin-&_nc_ohc=xnsUDDcUkKEQ7kNvwE7AYVG&_nc_oc=AdoiAL-XFmTyNK5NMiTkooda-fJYf4f9HbcE9VwVBZvZerMlJTkQdMPvxAGMkPcwXYw&_nc_zt=23&_nc_ht=scontent.fmnl37-1.fna&_nc_gid=OUSYSHwr2g02Xyx-gkgJuA&_nc_ss=7b3a8&oh=00_AQVqrc3V2w2rz9HNzge2rBiFAsIAEJ9xMoNmPwnr-6zplg&oe=6B170D68" alt="Richwell Logo">
-        <span>RichCare</span>
-    </a>
+<div class="login-container" id="loginPage">
+    <form class="login-box" id="loginForm">
+        <div class="login-logo">✚</div>
+        <h2>RichCare Admin</h2>
+        <p>Richwell Colleges Incorporated</p>
 
-    <nav id="navMenu">
-        <a href="#home" class="active">Home</a>
-        <a href="#about">About</a>
-        <a href="#queue">Register</a>
-        <a href="#appointment">Appointment</a>
-        <a href="#status">Track Queue</a>
-    </nav>
+        <label>Username</label>
+        <input type="text" id="username" placeholder="Enter username" required>
 
-    <button class="menu-btn" type="button" onclick="toggleMenu()">☰</button>
-</header>
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter password" required>
 
-<section class="hero" id="home">
-    <div class="hero-content">
-        <span class="school-name">RICHWELL COLLEGES INCORPORATED</span>
+        <button type="submit">Login</button>
+        <p id="loginError" class="error"></p>
 
-        <h1>Your Health,<br><span>Our Priority.</span></h1>
+        <a href="index.html">← Back to Website</a>
+    </form>
+</div>
+    
+<div class="dashboard" id="dashboardPage" style="display:none;">
 
-        <p>
-            A convenient school clinic system for Richwell students,
-            teachers, and staff. Register online, schedule appointments,
-            and monitor your queue with ease.
-        </p>
-
-        <a href="#queue" class="hero-btn">Get Started <span>→</span></a>
-    </div>
-
-    <div class="hero-logo">
-        <img src="https://scontent.fmnl37-1.fna.fbcdn.net/v/t39.30808-6/591966540_1234068245436016_2007946131934117471_n.jpg?stp=dst-jpg_tt6&cstp=mx1250x1250&ctp=s1250x1250&_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_eui2=AeHLLSbXo-TazguB1Gc-Z3EvcpElGXEGkVhykSUZcQaRWBUIVhREez1ePSj0TQG21hRU5WvuGynYPZaXnvHUIin-&_nc_ohc=xnsUDDcUkKEQ7kNvwE7AYVG&_nc_oc=AdoiAL-XFmTyNK5NMiTkooda-fJYf4f9HbcE9VwVBZvZerMlJTkQdMPvxAGMkPcwXYw&_nc_zt=23&_nc_ht=scontent.fmnl37-1.fna&_nc_gid=OUSYSHwr2g02Xyx-gkgJuA&_nc_ss=7b3a8&oh=00_AQVqrc3V2w2rz9HNzge2rBiFAsIAEJ9xMoNmPwnr-6zplg&oe=6B170D68" alt="Richwell Colleges">
-    </div>
-
-    <div class="hero-wave"></div>
-</section>
-
-<section class="section about" id="about">
-    <div class="section-heading">
-        <span class="small-title">ABOUT RICHCARE</span>
-        <h2>Making Clinic Visits Easier</h2>
-        <p>
-            RichCare is an online school clinic system that helps organize
-            student registration, staff appointments, and clinic queues
-            at Richwell Colleges Incorporated.
-        </p>
-    </div>
-</section>
-
-<section class="section services">
-    <div class="section-heading">
-        <span class="small-title">OUR FEATURES</span>
-        <h2>Clinic Services</h2>
-        <p>Convenient clinic services for the Richwell community.</p>
-    </div>
-
-    <div class="service-grid">
-        <div class="service-card">
-            <div class="service-icon">✚</div>
-            <h3>Student Registration</h3>
-            <p>Register online and receive your clinic queue number.</p>
+    <aside class="sidebar">
+        <div class="brand">
+            <span>✚</span>
+            <h2>RichCare</h2>
         </div>
 
-        <div class="service-card">
-            <div class="service-icon">▦</div>
-            <h3>Appointment Scheduling</h3>
-            <p>Teachers and staff can request a clinic schedule.</p>
-        </div>
+        <p class="admin-label">ADMIN PANEL</p>
 
-        <div class="service-card">
-            <div class="service-icon">♡</div>
-            <h3>Medical Examination</h3>
-            <p>Register for school medical examination services.</p>
-        </div>
+        <a href="#overview">▦ Dashboard</a>
+        <a href="#patients">♙ Patients</a>
+        <a href="#appointments">▣ Appointments</a>
 
-        <div class="service-card">
-            <div class="service-icon">◷</div>
-            <h3>Queue Monitoring</h3>
-            <p>Check your queue number and current status.</p>
-        </div>
-    </div>
-</section>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </aside>
 
-<section class="section form-section" id="queue">
-    <div class="section-heading">
-        <span class="small-title">STUDENT REGISTRATION</span>
-        <h2>Get Your Queue Number</h2>
-        <p>Complete the form to register for a clinic visit.</p>
-    </div>
+    <main class="main-content">
 
-    <div class="form-container">
-        <form id="queueForm">
+        <header class="topbar">
+            <div>
+                <h1>Admin Dashboard</h1>
+                <p>Richwell Colleges School Clinic</p>
+            </div>
+            <span class="admin-tag">Administrator</span>
+        </header>
+        
+        <section id="overview">
+            <h2>Overview</h2>
 
-            <div class="form-group">
-                <label for="fullName">Full Name</label>
-                <input type="text" id="fullName" placeholder="Enter your full name" required>
+            <div class="stats">
+                <div class="stat-card">
+                    <p>Total Patients</p>
+                    <h2 id="totalPatients">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Appointments</p>
+                    <h2 id="totalAppointments">0</h2>
+                </div>
+
+                <div class="stat-card">
+                    <p>Waiting Patients</p>
+                    <h2 id="waitingPatients">0</h2>
+                </div>
+            </div>
+        </section>
+        
+        <section class="table-section" id="patients">
+            <div class="section-title">
+                <div>
+                    <h2>Patient Records</h2>
+                    <p>Registered students and their queue information</p>
+                </div>
+                <button onclick="loadDashboard()">Refresh</button>
             </div>
 
-            <div class="form-group">
-                <label for="schoolId">Student ID</label>
-                <input type="text" id="schoolId" placeholder="Enter your student ID" required>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Queue No.</th>
+                            <th>Patient Name</th>
+                            <th>Student ID</th>
+                            <th>Contact</th>
+                            <th>Service</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="patientTable">
+                        <tr>
+                            <td colspan="6">No patient records found.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+        
+        <section class="table-section" id="appointments">
+            <div class="section-title">
+                <div>
+                    <h2>Appointment Records</h2>
+                    <p>Teacher and staff appointment requests</p>
+                </div>
             </div>
 
-            <div class="form-group">
-                <label for="patientType">Patient Type</label>
-                <select id="patientType" required>
-                    <option value="">Select type</option>
-                    <option>SHS</option>
-                    <option>College</option>
-                </select>
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Staff ID</th>
+                            <th>Contact</th>
+                            <th>Date</th>
+                            <th>Time</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="appointmentTable">
+                        <tr>
+                            <td colspan="6">No appointment records found.</td>
+                        </tr>
+                    </tbody>
+                </table>
             </div>
+        </section>
 
-            <div class="form-group">
-                <label for="contact">Contact Number</label>
-                <input
-                    type="text"
-                    id="contact"
-                    placeholder="+63"
-                    pattern="[0-9]{11}"
-                    maxlength="11"
-                    oninput="this.value = this.value.replace(/[^0-9]/g, '')"
-                    required
-                >
-            </div>
+        <footer class="dashboard-footer">
+            © 2026 RichCare | Richwell Colleges Incorporated
+        </footer>
 
-            <div class="form-group">
-                <label for="service">Reason for Visit</label>
-                <select id="service" required>
-                    <option value="">Select reason</option>
-                    <option>General Check-up</option>
-                    <option>School Medical Examination</option>
-                    <option>First Aid</option>
-                    <option>Medical Concern</option>
-                </select>
-            </div>
-
-            <div class="form-group">
-                <label for="reason">Additional Information</label>
-                <textarea id="reason" placeholder="Optional information"></textarea>
-            </div>
-
-            <button class="btn submit-btn" type="submit">
-                Get Queue Number
-            </button>
-        </form>
-
-        <div id="ticketResult" class="ticket hidden">
-            <h3>RichCare Queue Ticket</h3>
-            <h1 id="ticketNumber">RC-001</h1>
-            <p>Patient: <strong id="ticketName"></strong></p>
-            <p>Service: <strong id="ticketService"></strong></p>
-            <p>Type: <strong id="ticketType"></strong></p>
-            <p>Status: <strong id="ticketStatus">Waiting</strong></p>
-            <button class="print-btn" type="button" onclick="printTicket()">Print Ticket</button>
-        </div>
-    </div>
-</section>
-
-<section class="section appointment-section" id="appointment">
-    <div class="section-heading">
-        <span class="small-title">TEACHERS & STAFF</span>
-        <h2>Book an Appointment</h2>
-        <p>Choose your preferred clinic date and time.</p>
-    </div>
-
-    <div class="form-container">
-        <form id="appointmentForm">
-
-            <div class="form-group">
-                <label for="appointmentName">Full Name</label>
-                <input type="text" id="appointmentName" placeholder="Enter your full name" required>
-            </div>
-
-            <div class="form-group">
-                <label for="appointmentId">Teacher / Staff ID</label>
-                <input type="text" id="appointmentId" placeholder="Enter your ID" required>
-            </div>
-
-            <div class="form-group">
-                <label for="appointmentContact">Contact Number</label>
-                <input
-                    type="text"
-                    id="appointmentContact"
-                    placeholder="+63"
-                    pattern="\+63[0-9]{10}"
-                    maxlength="13"
-                    oninput="this.value = this.value.replace(/[^0-9]/g, '')"
-                    required
-                >
-            </div>
-
-            <div class="form-group">
-                <label for="appointmentDate">Appointment Date</label>
-                <input type="date" id="appointmentDate" required>
-            </div>
-
-            <div class="form-group">
-                <label for="appointmentTime">Preferred Time</label>
-                <select id="appointmentTime" required>
-                    <option value="">Select time</option>
-                    <option>8:00 AM - 9:00 AM</option>
-                    <option>9:00 AM - 10:00 AM</option>
-                    <option>10:00 AM - 11:00 AM</option>
-                    <option>1:00 PM - 2:00 PM</option>
-                    <option>2:00 PM - 3:00 PM</option>
-                </select>
-            </div>
-
-            <div class="form-group">
-                <label for="appointmentReason">Purpose of Appointment</label>
-                <textarea id="appointmentReason" placeholder="Enter purpose" required></textarea>
-            </div>
-
-            <button class="btn submit-btn" type="submit">
-                Request Appointment
-            </button>
-        </form>
-
-        <div id="appointmentResult" class="ticket hidden">
-            <h3>Appointment Request Received!</h3>
-            <p id="appointmentMessage"></p>
-        </div>
-    </div>
-</section>
-
-<section class="section tracking" id="status">
-    <div class="section-heading">
-        <span class="small-title">QUEUE MONITORING</span>
-        <h2>Track Your Queue</h2>
-        <p>Enter your queue number to check your current status.</p>
-    </div>
-
-    <div class="status-box">
-        <div class="status-input">
-            <input type="text" id="searchTicket" placeholder="Example: RC-001">
-            <button class="btn" type="button" onclick="checkStatus()">Check Status</button>
-        </div>
-
-        <div id="statusResult"></div>
-    </div>
-</section>
-
-<footer>
-    <div class="footer-content">
-        <div>
-            <h2>✚ RichCare</h2>
-            <p>Richwell Colleges Incorporated</p>
-            <p>School Clinic Management System</p>
-        </div>
-
-        <div>
-            <h3>Quick Links</h3>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#queue">Register</a>
-            <a href="#appointment">Appointment</a>
-            <a href="#status">Track Queue</a>
-        </div>
-    </div>
-
-    <div class="copyright">
-        © 2026 RichCare | Richwell Colleges Incorporated
-    </div>
-</footer>
+    </main>
+</div>
 
 <script src="script.js"></script>
 </body>
