@@ -15,6 +15,7 @@ body {
     background: #f5f1f7;
     color: #333;
 }
+
 .login-box {
     width: 350px;
     max-width: 90%;
@@ -131,7 +132,6 @@ section {
     margin-bottom: 35px;
     scroll-margin-top: 20px;
 }
-
 .cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
